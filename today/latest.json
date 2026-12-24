@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T22:52:18Z",
-  "snapshotPath": "today/snapshot-2026-12-24-2252.json",
-  "reportPath": "today/report-2026-12-24-2252.json",
+  "generatedAt": "2026-12-24T03:13:13Z",
+  "snapshotPath": "today/snapshot-2026-12-24-0313.json",
+  "reportPath": "today/report-2026-12-24-0313.json",
   "eventPath": "today/events-2026-12-24.ndjson",
   "commit": "local"
 }
