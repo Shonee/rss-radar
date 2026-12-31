@@ -1,0 +1,1515 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "generatedAt": "2026-12-31T18:40:25Z",
+  "totalItems": 1859,
+  "activeChannels": 70,
+  "windowStart": "2026-12-31T16:00:00Z",
+  "windowEnd": "2026-12-31T18:40:25Z",
+  "weights": {
+    "sourceOverlap": 0.4,
+    "recency": 0.25,
+    "frequency": 0.2,
+    "channelWeight": 0.1,
+    "keywordHeat": 0.05
+  },
+  "categoryStats": [
+    {
+      "category": "tech_blog",
+      "label": "科技博客",
+      "itemCount": 860,
+      "channelCount": 47,
+      "ratio": 0.4626143087681549
+    },
+    {
+      "category": "news",
+      "label": "新闻",
+      "itemCount": 734,
+      "channelCount": 45,
+      "ratio": 0.39483593329747174
+    },
+    {
+      "category": "ai",
+      "label": "AI",
+      "itemCount": 511,
+      "channelCount": 62,
+      "ratio": 0.2748789671866595
+    },
+    {
+      "category": "other",
+      "label": "其他",
+      "itemCount": 253,
+      "channelCount": 13,
+      "ratio": 0.13609467455621302
+    },
+    {
+      "category": "dev_community",
+      "label": "开发者社区",
+      "itemCount": 204,
+      "channelCount": 23,
+      "ratio": 0.10973641742872513
+    },
+    {
+      "category": "newsletter",
+      "label": "周报",
+      "itemCount": 120,
+      "channelCount": 10,
+      "ratio": 0.064550833781603
+    },
+    {
+      "category": "finance",
+      "label": "财经",
+      "itemCount": 43,
+      "channelCount": 16,
+      "ratio": 0.023130715438407747
+    },
+    {
+      "category": "podcast",
+      "label": "播客",
+      "itemCount": 34,
+      "channelCount": 11,
+      "ratio": 0.01828940290478752
+    }
+  ],
+  "hotList": [
+    {
+      "rank": 1,
+      "id": "it_d70e38537d97",
+      "title": "上周蠎快讯 2025/19",
+      "url": "https://weekly.pychina.org/pyrecap/pyrw-2519.html",
+      "channelId": "pychina-weekly",
+      "channelName": "蠎周刊（Python 周刊）",
+      "category": [
+        "newsletter",
+        "ai",
+        "tech_blog",
+        "news"
+      ],
+      "hotScore": 1,
+      "sourceCount": 10,
+      "channelNames": [
+        "蠎周刊（Python 周刊）"
+      ],
+      "publishedAt": "2025-05-12T03:42:00Z",
+      "components": {
+        "zSource": 1,
+        "decay": 0,
+        "zChannel": 0.6,
+        "zKw": 1,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 2,
+      "id": "it_f8580849a839",
+      "title": "上周蠎快讯 2025/09",
+      "url": "https://weekly.pychina.org/pyrecap/pyrw-2509.html",
+      "channelId": "pychina-weekly",
+      "channelName": "蠎周刊（Python 周刊）",
+      "category": [
+        "newsletter",
+        "tech_blog",
+        "news"
+      ],
+      "hotScore": 1,
+      "sourceCount": 7,
+      "channelNames": [
+        "蠎周刊（Python 周刊）"
+      ],
+      "publishedAt": "2025-03-03T03:42:00Z",
+      "components": {
+        "zSource": 1,
+        "decay": 0,
+        "zChannel": 0.6,
+        "zKw": 1,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 3,
+      "id": "it_9d1e40eb8f49",
+      "title": "(untitled)",
+      "url": "https://micheer.net/archives/1128.html",
+      "channelId": "micheer",
+      "channelName": "我的小角落",
+      "category": [
+        "tech_blog"
+      ],
+      "hotScore": 0.9334230680841018,
+      "sourceCount": 6,
+      "channelNames": [
+        "我的小角落",
+        "笨方法学写作"
+      ],
+      "publishedAt": "2026-11-23T13:56:33Z",
+      "components": {
+        "zSource": 1,
+        "decay": 0,
+        "zChannel": 0.5,
+        "zKw": 0,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 4,
+      "id": "it_b170d0ef3572",
+      "title": "元旦快乐",
+      "url": "https://www.nodeseek.com/post-1172367-1",
+      "channelId": "rss-nodeseek",
+      "channelName": "NodeSeek",
+      "category": [
+        "news"
+      ],
+      "hotScore": 0.7856692967614328,
+      "sourceCount": 2,
+      "channelNames": [
+        "NodeSeek"
+      ],
+      "publishedAt": "2026-12-31T18:06:38Z",
+      "components": {
+        "zSource": 0.4,
+        "decay": 0.937,
+        "zChannel": 0.5,
+        "zKw": 0,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 5,
+      "id": "it_e2e6b723cc48",
+      "title": "The.Price.Is.Right.2026.12.30.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+      "url": "https://www.torlock.com/torrent/68779363/the-price-is-right-2026-12-30-1080p-hevc-x265.html",
+      "channelId": "torlock",
+      "channelName": "Torlock",
+      "category": [
+        "other"
+      ],
+      "hotScore": 0.7675657769362308,
+      "sourceCount": 2,
+      "channelNames": [
+        "Torlock"
+      ],
+      "publishedAt": "2026-12-31T16:43:17Z",
+      "components": {
+        "zSource": 0.4,
+        "decay": 0.798,
+        "zChannel": 0.5,
+        "zKw": 0.4,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 6,
+      "id": "it_a915afd0a2ba",
+      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "url": "https://packages.ubuntu.com/",
+      "channelId": "hacker-news",
+      "channelName": "Hacker News",
+      "category": [
+        "dev_community",
+        "news"
+      ],
+      "hotScore": 0.7096870059361778,
+      "sourceCount": 1,
+      "channelNames": [
+        "Hacker News"
+      ],
+      "publishedAt": "2026-12-31T18:04:40Z",
+      "components": {
+        "zSource": 0.2,
+        "decay": 0.933,
+        "zChannel": 0.9,
+        "zKw": 0.4,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 7,
+      "id": "it_e16e7e0dba9b",
+      "title": "HelloGitHub 第 122 期",
+      "url": "https://hellogithub.com/periodical/volume/122",
+      "channelId": "hellogithub",
+      "channelName": "HelloGitHub 月刊",
+      "category": [
+        "news"
+      ],
+      "hotScore": 0.6925780948161654,
+      "sourceCount": 3,
+      "channelNames": [
+        "HelloGitHub 月刊"
+      ],
+      "publishedAt": "2026-05-28T00:07:51Z",
+      "components": {
+        "zSource": 0.6,
+        "decay": 0,
+        "zChannel": 0.5,
+        "zKw": 0.8,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 8,
+      "id": "it_21f46ab5833f",
+      "title": "HelloGitHub 第 110 期",
+      "url": "https://hellogithub.com/periodical/volume/110",
+      "channelId": "hellogithub",
+      "channelName": "HelloGitHub 月刊",
+      "category": [
+        "news"
+      ],
+      "hotScore": 0.6796786943297509,
+      "sourceCount": 3,
+      "channelNames": [
+        "HelloGitHub 月刊"
+      ],
+      "publishedAt": "2025-05-28T00:05:12Z",
+      "components": {
+        "zSource": 0.6,
+        "decay": 0,
+        "zChannel": 0.5,
+        "zKw": 0.6,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 9,
+      "id": "it_aaf30f1a9f85",
+      "title": "【收】云悠 yunyoo 洛杉矶 C.Pre CVM - Basic / Plus（216段+15r，其他段剩余价值）",
+      "url": "https://www.nodeseek.com/post-1172382-1",
+      "channelId": "rss-nodeseek",
+      "channelName": "NodeSeek",
+      "category": [
+        "news"
+      ],
+      "hotScore": 0.678848816455899,
+      "sourceCount": 1,
+      "channelNames": [
+        "NodeSeek"
+      ],
+      "publishedAt": "2026-12-31T18:39:05Z",
+      "components": {
+        "zSource": 0.2,
+        "decay": 0.997,
+        "zChannel": 0.5,
+        "zKw": 0.4,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 10,
+      "id": "it_03fc42116910",
+      "title": "超值性价比的25/27/32寸的DIY电竞液晶显示器，848元起，180/240/420Hz高刷电竞屏，高色域设计专业屏应有尽有，立即购买，享本站渠道专属优惠！",
+      "url": "https://masuit.net/p8",
+      "channelId": "masuit",
+      "channelName": "懒得勤快的博客",
+      "category": [
+        "tech_blog"
+      ],
+      "hotScore": 0.666156449637459,
+      "sourceCount": 1,
+      "channelNames": [
+        "懒得勤快的博客"
+      ],
+      "publishedAt": "2026-12-31T18:39:34Z",
+      "components": {
+        "zSource": 0.2,
+        "decay": 0.998,
+        "zChannel": 0.5,
+        "zKw": 0.2,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "word": "项目",
+      "count": 1295,
+      "weight": 1
+    },
+    {
+      "word": "ai",
+      "count": 419,
+      "weight": 0.32355212355212354
+    },
+    {
+      "word": "2026",
+      "count": 343,
+      "weight": 0.2648648648648649
+    },
+    {
+      "word": "12",
+      "count": 329,
+      "weight": 0.25405405405405407
+    },
+    {
+      "word": "数据",
+      "count": 266,
+      "weight": 0.20540540540540542
+    },
+    {
+      "word": "macos",
+      "count": 247,
+      "weight": 0.19073359073359072
+    },
+    {
+      "word": "https",
+      "count": 245,
+      "weight": 0.1891891891891892
+    },
+    {
+      "word": "python",
+      "count": 239,
+      "weight": 0.18455598455598454
+    },
+    {
+      "word": "使用",
+      "count": 218,
+      "weight": 0.16833976833976835
+    },
+    {
+      "word": "完成",
+      "count": 215,
+      "weight": 0.16602316602316602
+    },
+    {
+      "word": "智能",
+      "count": 200,
+      "weight": 0.15444015444015444
+    },
+    {
+      "word": "支持",
+      "count": 181,
+      "weight": 0.13976833976833977
+    },
+    {
+      "word": "模型",
+      "count": 179,
+      "weight": 0.13822393822393822
+    },
+    {
+      "word": "分钟",
+      "count": 173,
+      "weight": 0.1335907335907336
+    },
+    {
+      "word": "游戏",
+      "count": 167,
+      "weight": 0.12895752895752896
+    },
+    {
+      "word": "安装",
+      "count": 166,
+      "weight": 0.12818532818532818
+    },
+    {
+      "word": "系统",
+      "count": 166,
+      "weight": 0.12818532818532818
+    },
+    {
+      "word": "zoom.quiet",
+      "count": 164,
+      "weight": 0.12664092664092663
+    },
+    {
+      "word": "时间",
+      "count": 164,
+      "weight": 0.12664092664092663
+    },
+    {
+      "word": "开发",
+      "count": 160,
+      "weight": 0.12355212355212356
+    }
+  ],
+  "crossSource": [
+    {
+      "topic": "上周蠎快讯 2025/22",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_3c08e22c0872"
+      ],
+      "channelNames": [
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）"
+      ]
+    },
+    {
+      "topic": "\n        技术普惠如何接住老年人？拼多多重估平台服务\n      ",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_52756eed1a96"
+      ],
+      "channelNames": [
+        "极客公园",
+        "极客公园"
+      ]
+    },
+    {
+      "topic": "Sunbringer",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_4d8731b974f6"
+      ],
+      "channelNames": [
+        "Pixiv(艺术家社区)",
+        "Pixiv(艺术家社区)"
+      ]
+    },
+    {
+      "topic": "(untitled)",
+      "sourceCount": 6,
+      "itemIds": [
+        "it_9d1e40eb8f49"
+      ],
+      "channelNames": [
+        "我的小角落",
+        "笨方法学写作",
+        "我的小角落",
+        "我的小角落",
+        "我的小角落",
+        "我的小角落"
+      ]
+    },
+    {
+      "topic": "元旦快乐",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_b170d0ef3572"
+      ],
+      "channelNames": [
+        "NodeSeek",
+        "NodeSeek"
+      ]
+    },
+    {
+      "topic": "【黑果小兵】【微信首发】macOS Big Sur 11.3.1 20E241 Installer for OpenCore 0.6.8 and CLOVER 5134 and PE三EFI分区原版镜像",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_469fdd72dc76"
+      ],
+      "channelNames": [
+        "黑果小兵的部落阁",
+        "黑果小兵的部落阁"
+      ]
+    },
+    {
+      "topic": "【黑果小兵】【微信首发】macOS Big Sur 11.2.2 20D80 Installer for OpenCore 0.6.7 and CLOVER 5131 and PE三EFI分区原版镜像",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_488c42889f2f"
+      ],
+      "channelNames": [
+        "黑果小兵的部落阁",
+        "黑果小兵的部落阁"
+      ]
+    },
+    {
+      "topic": "【微信首发】macOS Catalina 10.15.7 19H15 正式版 Clover 5126/OC/PE三分区支持Intel及AMD双平台原版镜像",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_fa8efa3ef1ed"
+      ],
+      "channelNames": [
+        "黑果小兵的部落阁",
+        "黑果小兵的部落阁"
+      ]
+    },
+    {
+      "topic": "【黑果小兵】macOS High Sierra 10.13DB9 17A360a with Clover 4189原版镜像",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_b59a3046cd99"
+      ],
+      "channelNames": [
+        "黑果小兵的部落阁",
+        "黑果小兵的部落阁"
+      ]
+    },
+    {
+      "topic": "上周蠎快讯 2025/21",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_22ee2c3db279"
+      ],
+      "channelNames": [
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）"
+      ]
+    },
+    {
+      "topic": "上周蠎快讯 2025/19",
+      "sourceCount": 10,
+      "itemIds": [
+        "it_d70e38537d97"
+      ],
+      "channelNames": [
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）"
+      ]
+    },
+    {
+      "topic": "上周蠎快讯 2025/09",
+      "sourceCount": 7,
+      "itemIds": [
+        "it_f8580849a839"
+      ],
+      "channelNames": [
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）"
+      ]
+    },
+    {
+      "topic": "上周蠎快讯 2025/08",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_070054f7c831"
+      ],
+      "channelNames": [
+        "蠎周刊（Python 周刊）",
+        "蠎周刊（Python 周刊）"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 122 期",
+      "sourceCount": 3,
+      "itemIds": [
+        "it_e16e7e0dba9b"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 119 期",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_0ac638d474b6"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 118 期",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_5cfff89545c2"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 117 期",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_b7e23e073615"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 116 期",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_ba83f7f1a1da"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 115 期",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_a54b6d68932a"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 114 期",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_0437296dd711"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 113 期",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_3806d3aaabb8"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 111 期",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_b834d4c2dea1"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "HelloGitHub 第 110 期",
+      "sourceCount": 3,
+      "itemIds": [
+        "it_21f46ab5833f"
+      ],
+      "channelNames": [
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊",
+        "HelloGitHub 月刊"
+      ]
+    },
+    {
+      "topic": "The.Price.Is.Right.2026.12.30.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_e2e6b723cc48"
+      ],
+      "channelNames": [
+        "Torlock",
+        "Torlock"
+      ]
+    },
+    {
+      "topic": "Encounter Game Dev Progress Video MS2",
+      "sourceCount": 2,
+      "itemIds": [
+        "it_0c314ee5f131"
+      ],
+      "channelNames": [
+        "ShrekShao",
+        "ShrekShao"
+      ]
+    },
+    {
+      "topic": "WordPress 网站开发“微信小程序”实战(五)",
+      "sourceCount": 3,
+      "itemIds": [
+        "it_c8500fdf0bb6"
+      ],
+      "channelNames": [
+        "DeveWork",
+        "DeveWork",
+        "DeveWork"
+      ]
+    }
+  ],
+  "channelActivity": [
+    {
+      "channelId": "hutusi",
+      "channelName": "胡涂说",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 145,
+      "lastUpdatedAt": "2026-11-27T00:00:00Z",
+      "activityScore": 0.07799892415277031
+    },
+    {
+      "channelId": "daliansky",
+      "channelName": "黑果小兵的部落阁",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 124,
+      "lastUpdatedAt": "2024-09-18T07:00:00Z",
+      "activityScore": 0.06670252824098978
+    },
+    {
+      "channelId": "hellogithub",
+      "channelName": "HelloGitHub 月刊",
+      "category": [
+        "news"
+      ],
+      "itemCount": 117,
+      "lastUpdatedAt": "2026-12-28T00:10:42Z",
+      "activityScore": 0.06293706293706294
+    },
+    {
+      "channelId": "huggingface-blog",
+      "channelName": "Hugging Face Blog",
+      "category": [
+        "ai"
+      ],
+      "itemCount": 100,
+      "lastUpdatedAt": "2026-12-21T18:12:39Z",
+      "activityScore": 0.05379236148466918
+    },
+    {
+      "channelId": "v2ex",
+      "channelName": "V2EX",
+      "category": [
+        "dev_community"
+      ],
+      "itemCount": 90,
+      "lastUpdatedAt": "2026-12-31T17:52:16Z",
+      "activityScore": 0.04841312533620226
+    },
+    {
+      "channelId": "pychina-weekly",
+      "channelName": "蠎周刊（Python 周刊）",
+      "category": [
+        "newsletter",
+        "tech_blog",
+        "news"
+      ],
+      "itemCount": 82,
+      "lastUpdatedAt": "2026-12-27T03:42:00Z",
+      "activityScore": 0.04410973641742873
+    },
+    {
+      "channelId": "rakuen-thec",
+      "channelName": "Pixiv(艺术家社区)",
+      "category": [
+        "news"
+      ],
+      "itemCount": 72,
+      "lastUpdatedAt": "2026-12-30T14:29:04Z",
+      "activityScore": 0.038730500268961805
+    },
+    {
+      "channelId": "ithome",
+      "channelName": "IT之家",
+      "category": [
+        "news"
+      ],
+      "itemCount": 60,
+      "lastUpdatedAt": "2026-12-31T15:49:04Z",
+      "activityScore": 0.0322754168908015
+    },
+    {
+      "channelId": "douban",
+      "channelName": "豆瓣",
+      "category": [
+        "other"
+      ],
+      "itemCount": 59,
+      "lastUpdatedAt": "2026-12-31T11:40:16Z",
+      "activityScore": 0.03173749327595481
+    },
+    {
+      "channelId": "oschina",
+      "channelName": "开源中国",
+      "category": [
+        "dev_community",
+        "news"
+      ],
+      "itemCount": 50,
+      "lastUpdatedAt": "2026-12-31T10:35:31Z",
+      "activityScore": 0.02689618074233459
+    },
+    {
+      "channelId": "199it",
+      "channelName": "199IT",
+      "category": [
+        "news"
+      ],
+      "itemCount": 50,
+      "lastUpdatedAt": "2026-12-30T22:00:53Z",
+      "activityScore": 0.02689618074233459
+    },
+    {
+      "channelId": "laruence",
+      "channelName": "风雪之隅",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 50,
+      "lastUpdatedAt": "2026-10-30T09:43:24Z",
+      "activityScore": 0.02689618074233459
+    },
+    {
+      "channelId": "ptt",
+      "channelName": "PTT(台湾论坛)",
+      "category": [
+        "other"
+      ],
+      "itemCount": 38,
+      "lastUpdatedAt": "2026-12-31T18:37:01Z",
+      "activityScore": 0.020441097364174286
+    },
+    {
+      "channelId": "hacker-news",
+      "channelName": "Hacker News",
+      "category": [
+        "dev_community",
+        "news",
+        "ai"
+      ],
+      "itemCount": 30,
+      "lastUpdatedAt": "2026-12-31T18:04:40Z",
+      "activityScore": 0.01613770844540075
+    },
+    {
+      "channelId": "36kr",
+      "channelName": "36氪",
+      "category": [
+        "news"
+      ],
+      "itemCount": 30,
+      "lastUpdatedAt": "2026-12-31T12:54:46Z",
+      "activityScore": 0.01613770844540075
+    },
+    {
+      "channelId": "rengwuxian",
+      "channelName": "扔物线",
+      "category": [
+        "other",
+        "tech_blog"
+      ],
+      "itemCount": 30,
+      "lastUpdatedAt": "2024-12-27T10:02:13Z",
+      "activityScore": 0.01613770844540075
+    },
+    {
+      "channelId": "geekpark",
+      "channelName": "极客公园",
+      "category": [
+        "news"
+      ],
+      "itemCount": 29,
+      "lastUpdatedAt": "2026-12-31T11:57:09Z",
+      "activityScore": 0.015599784830554062
+    },
+    {
+      "channelId": "torlock",
+      "channelName": "Torlock",
+      "category": [
+        "other"
+      ],
+      "itemCount": 29,
+      "lastUpdatedAt": "2026-12-31T16:43:35Z",
+      "activityScore": 0.015599784830554062
+    },
+    {
+      "channelId": "devework",
+      "channelName": "DeveWork",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 27,
+      "lastUpdatedAt": "2025-02-15T00:59:27Z",
+      "activityScore": 0.014523937600860678
+    },
+    {
+      "channelId": "solidot",
+      "channelName": "奇客Solidot",
+      "category": [
+        "news",
+        "dev_community"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2026-12-31T15:10:56Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "ifanr",
+      "channelName": "爱范儿",
+      "category": [
+        "news",
+        "ai"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2026-12-31T11:20:30Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "gcores",
+      "channelName": "机核",
+      "category": [
+        "podcast"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2026-12-31T15:00:00Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "bytedance-tech",
+      "channelName": "字节跳动技术团队官方博客",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2024-04-16T01:01:10Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "ctrip-tech",
+      "channelName": "携程技术",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2026-05-13T02:08:50Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "apple",
+      "channelName": "Apple新闻",
+      "category": [
+        "news"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2026-12-17T14:59:13Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "toodaylab",
+      "channelName": "理想生活实验室",
+      "category": [
+        "other",
+        "news"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2026-12-31T00:30:00Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "flingtrainer",
+      "channelName": "FLiNG Trainer",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2026-12-17T00:12:58Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "blog-devtang",
+      "channelName": "唐巧的博客",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2026-12-12T15:52:00Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "blog-t9t",
+      "channelName": "透明创业实验",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2023-12-01T00:00:00Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "phodal",
+      "channelName": "Phodal",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2026-12-28T03:36:00Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "dumplingbao-github",
+      "channelName": "diss带码",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2023-01-11T05:01:08Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "feedx",
+      "channelName": "cnBeta",
+      "category": [
+        "news"
+      ],
+      "itemCount": 20,
+      "lastUpdatedAt": "2022-10-26T05:16:03Z",
+      "activityScore": 0.010758472296933835
+    },
+    {
+      "channelId": "rss-nodeseek",
+      "channelName": "NodeSeek",
+      "category": [
+        "news"
+      ],
+      "itemCount": 19,
+      "lastUpdatedAt": "2026-12-31T18:39:05Z",
+      "activityScore": 0.010220548682087143
+    },
+    {
+      "channelId": "blog-codingnow",
+      "channelName": "云风的 BLOG",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 15,
+      "lastUpdatedAt": "2026-12-27T09:52:07Z",
+      "activityScore": 0.008068854222700376
+    },
+    {
+      "channelId": "bitinn",
+      "channelName": "比特客栈的文艺复兴",
+      "category": [
+        "news"
+      ],
+      "itemCount": 15,
+      "lastUpdatedAt": "2026-09-22T16:58:01Z",
+      "activityScore": 0.008068854222700376
+    },
+    {
+      "channelId": "ghost-mout",
+      "channelName": "MouT.me",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 15,
+      "lastUpdatedAt": "2020-07-24T09:43:15Z",
+      "activityScore": 0.008068854222700376
+    },
+    {
+      "channelId": "masuit",
+      "channelName": "懒得勤快的博客",
+      "category": [
+        "tech_blog",
+        "ai",
+        "news"
+      ],
+      "itemCount": 14,
+      "lastUpdatedAt": "2026-12-31T18:39:34Z",
+      "activityScore": 0.007530930607853685
+    },
+    {
+      "channelId": "wpdaxue",
+      "channelName": "WordPress大学",
+      "category": [
+        "tech_blog",
+        "dev_community"
+      ],
+      "itemCount": 12,
+      "lastUpdatedAt": "2026-10-22T09:52:44Z",
+      "activityScore": 0.006455083378160301
+    },
+    {
+      "channelId": "blog-lilydjwg",
+      "channelName": "依云",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 12,
+      "lastUpdatedAt": "2026-12-18T07:32:19Z",
+      "activityScore": 0.006455083378160301
+    },
+    {
+      "channelId": "appinn",
+      "channelName": "小众软件",
+      "category": [
+        "other",
+        "news"
+      ],
+      "itemCount": 11,
+      "lastUpdatedAt": "2026-12-31T09:09:48Z",
+      "activityScore": 0.005917159763313609
+    },
+    {
+      "channelId": "woshipm",
+      "channelName": "人人都是产品经理",
+      "category": [
+        "other",
+        "ai"
+      ],
+      "itemCount": 11,
+      "lastUpdatedAt": "2026-11-02T09:11:13Z",
+      "activityScore": 0.005917159763313609
+    },
+    {
+      "channelId": "yystv",
+      "channelName": "游研社",
+      "category": [
+        "other",
+        "ai"
+      ],
+      "itemCount": 11,
+      "lastUpdatedAt": "2026-12-31T14:15:00Z",
+      "activityScore": 0.005917159763313609
+    },
+    {
+      "channelId": "sspai",
+      "channelName": "少数派",
+      "category": [
+        "tech_blog",
+        "dev_community"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-12-31T10:29:45Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "github-blog",
+      "channelName": "GitHub Blog",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-12-30T16:00:00Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "xclient",
+      "channelName": "精品MAC应用分享",
+      "category": [
+        "other",
+        "ai"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-12-30T16:49:25Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "williamlong",
+      "channelName": "月光博客",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-12-30T05:02:35Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "techug",
+      "channelName": "程序员、编程语言、软件开发、编程技术",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-12-26T01:36:51Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "meituan-tech",
+      "channelName": "美团技术团队",
+      "category": [
+        "tech_blog",
+        "ai",
+        "dev_community",
+        "newsletter"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-12-24T00:00:00Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "runningcheese",
+      "channelName": "奔跑中的奶酪",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-03-10T11:30:16Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "imtx",
+      "channelName": "I'M TUALATRIX",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2025-07-23T02:37:04Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "weiwuhui",
+      "channelName": "扯氮集",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-12-28T02:15:00Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "macshuo",
+      "channelName": "MacTalk-池建强的随想录",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-11-01T08:47:24Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "dongwm",
+      "channelName": "小明明s à domicile",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2023-05-16T00:00:00Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "luolei",
+      "channelName": "罗磊的独立博客",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-09-29T00:00:00Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "daimajia",
+      "channelName": "代码家",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-12-14T04:17:05Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "greatdk",
+      "channelName": "王登科-DK博客",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-07-02T06:44:27Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "hawstein",
+      "channelName": "Hawstein's Blog",
+      "category": [
+        "tech_blog",
+        "ai",
+        "podcast"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2025-08-13T00:00:00Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "haijiaoshi",
+      "channelName": "海交史",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-11-11T08:13:12Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "blog-farmostwood",
+      "channelName": "木遥",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2023-07-13T06:43:00Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "tumutanzi",
+      "channelName": "土木坛子",
+      "category": [
+        "tech_blog",
+        "ai"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-12-30T16:00:00Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "feeds-feedburner-kenengbarss",
+      "channelName": "可能吧",
+      "category": [
+        "other"
+      ],
+      "itemCount": 10,
+      "lastUpdatedAt": "2026-04-28T11:07:31Z",
+      "activityScore": 0.0053792361484669175
+    },
+    {
+      "channelId": "shuge",
+      "channelName": "书格",
+      "category": [
+        "other"
+      ],
+      "itemCount": 9,
+      "lastUpdatedAt": "2026-12-21T03:05:23Z",
+      "activityScore": 0.004841312533620226
+    },
+    {
+      "channelId": "shrekshao-github",
+      "channelName": "ShrekShao",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 9,
+      "lastUpdatedAt": "2021-02-24T00:00:00Z",
+      "activityScore": 0.004841312533620226
+    },
+    {
+      "channelId": "cnfeat",
+      "channelName": "笨方法学写作",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 9,
+      "lastUpdatedAt": "2026-07-15T20:05:00Z",
+      "activityScore": 0.004841312533620226
+    },
+    {
+      "channelId": "iui-su",
+      "channelName": "不死鸟 - 分享为王官网",
+      "category": [
+        "other",
+        "news"
+      ],
+      "itemCount": 8,
+      "lastUpdatedAt": "2026-12-31T16:13:00Z",
+      "activityScore": 0.004303388918773534
+    },
+    {
+      "channelId": "huxiu",
+      "channelName": "虎嗅",
+      "category": [
+        "news",
+        "finance"
+      ],
+      "itemCount": 8,
+      "lastUpdatedAt": "2026-12-31T17:18:25Z",
+      "activityScore": 0.004303388918773534
+    },
+    {
+      "channelId": "feeds-feedburner",
+      "channelName": "书伴",
+      "category": [
+        "other",
+        "news"
+      ],
+      "itemCount": 7,
+      "lastUpdatedAt": "2026-12-17T01:45:24Z",
+      "activityScore": 0.0037654653039268424
+    },
+    {
+      "channelId": "micheer",
+      "channelName": "我的小角落",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 6,
+      "lastUpdatedAt": "2026-11-23T13:56:33Z",
+      "activityScore": 0.0032275416890801506
+    },
+    {
+      "channelId": "free-apprcn",
+      "channelName": "反斗限免",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 3,
+      "lastUpdatedAt": "2026-12-31T15:52:54Z",
+      "activityScore": 0.0016137708445400753
+    },
+    {
+      "channelId": "feedx-photoworld-xml",
+      "channelName": "摄影世界",
+      "category": [
+        "news"
+      ],
+      "itemCount": 3,
+      "lastUpdatedAt": "2026-12-21T08:59:07Z",
+      "activityScore": 0.0016137708445400753
+    }
+  ],
+  "summary": "今日热度榜首《上周蠎快讯 2025/19》（来自 蠎周刊（Python 周刊），hotScore=1），关键词「项目」热度居前；26 个跨源主题。"
+}
