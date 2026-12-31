@@ -2,11 +2,11 @@
   "schemaVersion": "1.0",
   "date": "2026-12-31",
   "timezone": "Asia/Shanghai",
-  "generatedAt": "2026-12-30T22:02:50Z",
-  "totalItems": 2055,
+  "generatedAt": "2026-12-31T02:35:32Z",
+  "totalItems": 2105,
   "activeChannels": 70,
   "windowStart": "2026-12-30T16:00:00Z",
-  "windowEnd": "2026-12-30T22:02:50Z",
+  "windowEnd": "2026-12-31T02:35:32Z",
   "weights": {
     "sourceOverlap": 0.4,
     "recency": 0.25,
@@ -18,63 +18,148 @@
     {
       "category": "news",
       "label": "新闻",
-      "itemCount": 996,
-      "channelCount": 46,
-      "ratio": 0.4846715328467153
+      "itemCount": 988,
+      "channelCount": 44,
+      "ratio": 0.4693586698337292
     },
     {
       "category": "tech_blog",
       "label": "科技博客",
-      "itemCount": 846,
-      "channelCount": 47,
-      "ratio": 0.4116788321167883
+      "itemCount": 847,
+      "channelCount": 46,
+      "ratio": 0.402375296912114
     },
     {
       "category": "ai",
       "label": "AI",
-      "itemCount": 517,
-      "channelCount": 58,
-      "ratio": 0.25158150851581507
-    },
-    {
-      "category": "dev_community",
-      "label": "开发者社区",
-      "itemCount": 199,
-      "channelCount": 20,
-      "ratio": 0.09683698296836983
+      "itemCount": 528,
+      "channelCount": 60,
+      "ratio": 0.2508313539192399
     },
     {
       "category": "other",
       "label": "其他",
-      "itemCount": 196,
-      "channelCount": 12,
-      "ratio": 0.09537712895377129
+      "itemCount": 251,
+      "channelCount": 13,
+      "ratio": 0.11923990498812352
+    },
+    {
+      "category": "dev_community",
+      "label": "开发者社区",
+      "itemCount": 203,
+      "channelCount": 22,
+      "ratio": 0.09643705463182897
     },
     {
       "category": "newsletter",
       "label": "周报",
       "itemCount": 123,
-      "channelCount": 13,
-      "ratio": 0.059854014598540145
+      "channelCount": 12,
+      "ratio": 0.05843230403800475
     },
     {
       "category": "finance",
       "label": "财经",
-      "itemCount": 60,
+      "itemCount": 66,
       "channelCount": 18,
-      "ratio": 0.029197080291970802
+      "ratio": 0.031353919239904986
     },
     {
       "category": "podcast",
       "label": "播客",
-      "itemCount": 35,
-      "channelCount": 12,
-      "ratio": 0.0170316301703163
+      "itemCount": 37,
+      "channelCount": 14,
+      "ratio": 0.017577197149643706
     }
   ],
   "hotList": [
     {
       "rank": 1,
+      "id": "it_67629a3d0aa4",
+      "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年12月中国采购经理指数",
+      "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html",
+      "channelId": "stats-gov-cn",
+      "channelName": "国家统计局 · 数据解读",
+      "category": [
+        "news"
+      ],
+      "hotScore": 1,
+      "sourceCount": 16,
+      "channelNames": [
+        "国家统计局 · 数据解读"
+      ],
+      "publishedAt": "2026-12-31T09:30:00Z",
+      "components": {
+        "zSource": 1,
+        "decay": 1,
+        "zChannel": 0.6,
+        "zKw": 1,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 2,
+      "id": "it_638fc4798865",
+      "title": "www.UIndex.org    -    The Time Travelers Wife S01E03 720p HMAX WEB-DL DD5 1 x264-NTb",
+      "url": "https://www.torlock.com/torrent/68775097/the-time-travelers-wife-s01e03-720p-hmax-web-dl-dd5-1.html",
+      "channelId": "torlock",
+      "channelName": "Torlock",
+      "category": [
+        "other"
+      ],
+      "hotScore": 0.8505518891973715,
+      "sourceCount": 4,
+      "channelNames": [
+        "Torlock"
+      ],
+      "publishedAt": "2026-12-31T02:19:39Z",
+      "components": {
+        "zSource": 0.8,
+        "decay": 0.97,
+        "zChannel": 0.5,
+        "zKw": 0,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 3,
+      "id": "it_024a9c8f1e20",
+      "title": "www.UIndex.org    -    Episodes S02E06 1080p AMZN WEBRip DD5 1 x264-NTb",
+      "url": "https://www.torlock.com/torrent/68775093/episodes-s02e06-1080p-amzn-webrip-dd5-1.html",
+      "channelId": "torlock",
+      "channelName": "Torlock",
+      "category": [
+        "other",
+        "podcast"
+      ],
+      "hotScore": 0.8497118765317863,
+      "sourceCount": 4,
+      "channelNames": [
+        "Torlock"
+      ],
+      "publishedAt": "2026-12-31T02:17:30Z",
+      "components": {
+        "zSource": 0.8,
+        "decay": 0.966,
+        "zChannel": 0.5,
+        "zKw": 0,
+        "w1": 0.4,
+        "w2": 0.25,
+        "w3": 0.2,
+        "w4": 0.1,
+        "w5": 0.05
+      }
+    },
+    {
+      "rank": 4,
       "id": "it_2af5c55e2513",
       "title": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据",
       "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html",
@@ -83,7 +168,7 @@
       "category": [
         "news"
       ],
-      "hotScore": 1,
+      "hotScore": 0.7972401093667849,
       "sourceCount": 14,
       "channelNames": [
         "国家统计局 · 数据解读"
@@ -102,7 +187,7 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 5,
       "id": "it_6fb8e5ac4cf6",
       "title": "国家统计局城市司首席统计师董莉娟解读2026年11月份CPI和PPI数据",
       "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261209_1966047.html",
@@ -111,7 +196,7 @@
       "category": [
         "news"
       ],
-      "hotScore": 0.9999843866552613,
+      "hotScore": 0.7972327463060963,
       "sourceCount": 40,
       "channelNames": [
         "国家统计局 · 数据解读"
@@ -130,7 +215,7 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 6,
       "id": "it_6d0a8cc6ab0e",
       "title": "国家统计局新闻发言人就2026年11月份国民经济运行情况答记者问",
       "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966094.html",
@@ -139,7 +224,7 @@
       "category": [
         "news"
       ],
-      "hotScore": 0.9999843866552613,
+      "hotScore": 0.7972327463060963,
       "sourceCount": 25,
       "channelNames": [
         "国家统计局 · 数据解读"
@@ -158,7 +243,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 7,
       "id": "it_05c4e8b3a41c",
       "title": "国家统计局投资司首席统计师罗毅飞解读2025年1—11月份投资数据",
       "url": "https://www.stats.gov.cn/sj/sjjd/202512/t20251215_1962084.html",
@@ -168,7 +253,7 @@
         "news",
         "finance"
       ],
-      "hotScore": 0.9999843866552613,
+      "hotScore": 0.7972327463060963,
       "sourceCount": 18,
       "channelNames": [
         "国家统计局 · 数据解读"
@@ -187,7 +272,7 @@
       }
     },
     {
-      "rank": 5,
+      "rank": 8,
       "id": "it_2b10a8ca203f",
       "title": "国家统计局工业司统计师于卫宁解读工业企业利润数据",
       "url": "https://www.stats.gov.cn/sj/sjjd/202501/t20250127_1958494.html",
@@ -196,7 +281,7 @@
       "category": [
         "news"
       ],
-      "hotScore": 0.9999843866552613,
+      "hotScore": 0.7972327463060963,
       "sourceCount": 16,
       "channelNames": [
         "国家统计局 · 数据解读"
@@ -215,35 +300,7 @@
       }
     },
     {
-      "rank": 6,
-      "id": "it_2a817b8afbd8",
-      "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
-      "url": "https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html",
-      "channelId": "stats-gov-cn",
-      "channelName": "国家统计局 · 数据解读",
-      "category": [
-        "news"
-      ],
-      "hotScore": 0.9999843866552613,
-      "sourceCount": 15,
-      "channelNames": [
-        "国家统计局 · 数据解读"
-      ],
-      "publishedAt": "2026-11-30T09:30:00Z",
-      "components": {
-        "zSource": 1,
-        "decay": 0,
-        "zChannel": 0.6,
-        "zKw": 1,
-        "w1": 0.4,
-        "w2": 0.25,
-        "w3": 0.2,
-        "w4": 0.1,
-        "w5": 0.05
-      }
-    },
-    {
-      "rank": 7,
+      "rank": 9,
       "id": "it_7966f12a69ab",
       "title": "国家统计局贸经司首席统计师袁彦解读1—11月份消费市场数据",
       "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966088.html",
@@ -252,7 +309,7 @@
       "category": [
         "news"
       ],
-      "hotScore": 0.9999843866552613,
+      "hotScore": 0.7972327463060963,
       "sourceCount": 9,
       "channelNames": [
         "国家统计局 · 数据解读"
@@ -271,7 +328,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "it_c31815cc573a",
       "title": "国家统计局工业司统计师于卫宁解读2025年7月份工业企业利润数据",
       "url": "https://www.stats.gov.cn/sj/sjjd/202508/t20250827_1960883.html",
@@ -280,7 +337,7 @@
       "category": [
         "news"
       ],
-      "hotScore": 0.9999843866552613,
+      "hotScore": 0.7972327463060963,
       "sourceCount": 6,
       "channelNames": [
         "国家统计局 · 数据解读"
@@ -297,164 +354,108 @@
         "w4": 0.1,
         "w5": 0.05
       }
-    },
-    {
-      "rank": 9,
-      "id": "it_cb6b3f37ce55",
-      "title": "国家统计局城市司首席统计师王中华解读2026年4月份商品住宅销售价格变动情况统计数据",
-      "url": "https://www.stats.gov.cn/sj/sjjd/202605/t20260518_1963721.html",
-      "channelId": "stats-gov-cn",
-      "channelName": "国家统计局 · 数据解读",
-      "category": [
-        "news"
-      ],
-      "hotScore": 0.9890522331551337,
-      "sourceCount": 28,
-      "channelNames": [
-        "国家统计局 · 数据解读"
-      ],
-      "publishedAt": "2026-05-18T09:30:00Z",
-      "components": {
-        "zSource": 1,
-        "decay": 0,
-        "zChannel": 0.6,
-        "zKw": 0.8,
-        "w1": 0.4,
-        "w2": 0.25,
-        "w3": 0.2,
-        "w4": 0.1,
-        "w5": 0.05
-      }
-    },
-    {
-      "rank": 10,
-      "id": "it_2624d0559d41",
-      "title": "国家统计局服务业调查中心高级统计师赵庆河解读2025年8月中国采购经理指数",
-      "url": "https://www.stats.gov.cn/sj/sjjd/202508/t20250831_1960936.html",
-      "channelId": "stats-gov-cn",
-      "channelName": "国家统计局 · 数据解读",
-      "category": [
-        "news"
-      ],
-      "hotScore": 0.9890522331551337,
-      "sourceCount": 25,
-      "channelNames": [
-        "国家统计局 · 数据解读"
-      ],
-      "publishedAt": "2025-08-31T09:30:00Z",
-      "components": {
-        "zSource": 1,
-        "decay": 0,
-        "zChannel": 0.6,
-        "zKw": 0.8,
-        "w1": 0.4,
-        "w2": 0.25,
-        "w3": 0.2,
-        "w4": 0.1,
-        "w5": 0.05
-      }
     }
   ],
   "keywords": [
     {
       "word": "项目",
-      "count": 1321,
+      "count": 1306,
       "weight": 1
     },
     {
       "word": "ai",
-      "count": 429,
-      "weight": 0.32475397426192276
-    },
-    {
-      "word": "2026",
-      "count": 365,
-      "weight": 0.27630582891748673
-    },
-    {
-      "word": "经济",
-      "count": 365,
-      "weight": 0.27630582891748673
-    },
-    {
-      "word": "数据",
-      "count": 355,
-      "weight": 0.2687358062074186
-    },
-    {
-      "word": "发展",
-      "count": 354,
-      "weight": 0.2679788039364118
+      "count": 460,
+      "weight": 0.35222052067381315
     },
     {
       "word": "12",
-      "count": 351,
-      "weight": 0.2657077971233914
+      "count": 381,
+      "weight": 0.29173047473200614
+    },
+    {
+      "word": "经济",
+      "count": 376,
+      "weight": 0.2879019908116386
+    },
+    {
+      "word": "发展",
+      "count": 352,
+      "weight": 0.26952526799387444
     },
     {
       "word": "统计",
-      "count": 339,
-      "weight": 0.25662376987130964
+      "count": 344,
+      "weight": 0.26339969372128635
+    },
+    {
+      "word": "2026",
+      "count": 332,
+      "weight": 0.2542113323124043
+    },
+    {
+      "word": "数据",
+      "count": 311,
+      "weight": 0.23813169984686064
     },
     {
       "word": "消费",
-      "count": 330,
-      "weight": 0.2498107494322483
+      "count": 306,
+      "weight": 0.2343032159264931
     },
     {
       "word": "生产",
-      "count": 268,
-      "weight": 0.2028766086298259
+      "count": 272,
+      "weight": 0.2082695252679939
     },
     {
       "word": "服务",
-      "count": 247,
-      "weight": 0.18697956093868282
+      "count": 252,
+      "weight": 0.19295558958652373
     },
     {
       "word": "macos",
       "count": 246,
-      "weight": 0.186222558667676
+      "weight": 0.1883614088820827
     },
     {
       "word": "工业",
-      "count": 242,
-      "weight": 0.18319454958364875
+      "count": 244,
+      "weight": 0.18683001531393567
     },
     {
-      "word": "市场",
+      "word": "https",
       "count": 242,
-      "weight": 0.18319454958364875
-    },
-    {
-      "word": "智能",
-      "count": 237,
-      "weight": 0.1794095382286147
+      "weight": 0.18529862174578868
     },
     {
       "word": "python",
-      "count": 236,
-      "weight": 0.17865253595760788
+      "count": 237,
+      "weight": 0.18147013782542112
     },
     {
       "word": "国家",
-      "count": 230,
-      "weight": 0.17411052233156699
-    },
-    {
-      "word": "完成",
-      "count": 227,
-      "weight": 0.17183951551854657
-    },
-    {
-      "word": "中国",
-      "count": 225,
-      "weight": 0.17032551097653292
+      "count": 235,
+      "weight": 0.17993874425727413
     },
     {
       "word": "使用",
-      "count": 212,
-      "weight": 0.16048448145344435
+      "count": 230,
+      "weight": 0.17611026033690658
+    },
+    {
+      "word": "完成",
+      "count": 225,
+      "weight": 0.17228177641653905
+    },
+    {
+      "word": "中国",
+      "count": 223,
+      "weight": 0.17075038284839203
+    },
+    {
+      "word": "智能",
+      "count": 221,
+      "weight": 0.16921898928024504
     }
   ],
   "crossSource": [
@@ -809,6 +810,31 @@
       ]
     },
     {
+      "topic": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年12月中国采购经理指数",
+      "sourceCount": 16,
+      "itemIds": [
+        "it_67629a3d0aa4"
+      ],
+      "channelNames": [
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读",
+        "国家统计局 · 数据解读"
+      ]
+    },
+    {
       "topic": "国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据",
       "sourceCount": 14,
       "itemIds": [
@@ -954,30 +980,6 @@
         "国家统计局 · 数据解读",
         "国家统计局 · 数据解读",
         "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读",
-        "国家统计局 · 数据解读"
-      ]
-    },
-    {
-      "topic": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
-      "sourceCount": 15,
-      "itemIds": [
-        "it_2a817b8afbd8"
-      ],
-      "channelNames": [
         "国家统计局 · 数据解读",
         "国家统计局 · 数据解读",
         "国家统计局 · 数据解读",
@@ -1408,12 +1410,27 @@
       ]
     },
     {
-      "topic": "www.UIndex.org    -    Jet.Lag.The.Game.2022.S20E04.720p.HEVC.x265-MeGusta",
-      "sourceCount": 2,
+      "topic": "www.UIndex.org    -    The Time Travelers Wife S01E03 720p HMAX WEB-DL DD5 1 x264-NTb",
+      "sourceCount": 4,
       "itemIds": [
-        "it_2749b76822b8"
+        "it_638fc4798865"
       ],
       "channelNames": [
+        "Torlock",
+        "Torlock",
+        "Torlock",
+        "Torlock"
+      ]
+    },
+    {
+      "topic": "www.UIndex.org    -    Episodes S02E06 1080p AMZN WEBRip DD5 1 x264-NTb",
+      "sourceCount": 4,
+      "itemIds": [
+        "it_024a9c8f1e20"
+      ],
+      "channelNames": [
+        "Torlock",
+        "Torlock",
         "Torlock",
         "Torlock"
       ]
@@ -1449,9 +1466,9 @@
       "category": [
         "news"
       ],
-      "itemCount": 261,
-      "lastUpdatedAt": "2026-12-27T09:30:00Z",
-      "activityScore": 0.12700729927007298
+      "itemCount": 260,
+      "lastUpdatedAt": "2026-12-31T09:30:00Z",
+      "activityScore": 0.12351543942992874
     },
     {
       "channelId": "hutusi",
@@ -1462,7 +1479,7 @@
       ],
       "itemCount": 145,
       "lastUpdatedAt": "2026-11-27T00:00:00Z",
-      "activityScore": 0.0705596107055961
+      "activityScore": 0.0688836104513064
     },
     {
       "channelId": "daliansky",
@@ -1472,7 +1489,7 @@
       ],
       "itemCount": 124,
       "lastUpdatedAt": "2024-09-18T07:00:00Z",
-      "activityScore": 0.06034063260340632
+      "activityScore": 0.05890736342042755
     },
     {
       "channelId": "hellogithub",
@@ -1482,7 +1499,7 @@
       ],
       "itemCount": 117,
       "lastUpdatedAt": "2026-12-28T00:10:42Z",
-      "activityScore": 0.05693430656934306
+      "activityScore": 0.05558194774346793
     },
     {
       "channelId": "huggingface-blog",
@@ -1492,7 +1509,7 @@
       ],
       "itemCount": 100,
       "lastUpdatedAt": "2026-12-21T18:12:39Z",
-      "activityScore": 0.04866180048661801
+      "activityScore": 0.047505938242280284
     },
     {
       "channelId": "v2ex",
@@ -1501,8 +1518,8 @@
         "dev_community"
       ],
       "itemCount": 89,
-      "lastUpdatedAt": "2026-12-30T20:11:28Z",
-      "activityScore": 0.04330900243309002
+      "lastUpdatedAt": "2026-12-31T02:33:16Z",
+      "activityScore": 0.04228028503562945
     },
     {
       "channelId": "pychina-weekly",
@@ -1514,7 +1531,7 @@
       ],
       "itemCount": 82,
       "lastUpdatedAt": "2026-12-27T03:42:00Z",
-      "activityScore": 0.03990267639902676
+      "activityScore": 0.03895486935866983
     },
     {
       "channelId": "rakuen-thec",
@@ -1524,7 +1541,7 @@
       ],
       "itemCount": 75,
       "lastUpdatedAt": "2026-12-29T13:00:12Z",
-      "activityScore": 0.0364963503649635
+      "activityScore": 0.035629453681710214
     },
     {
       "channelId": "ithome",
@@ -1533,20 +1550,29 @@
         "news"
       ],
       "itemCount": 60,
-      "lastUpdatedAt": "2026-12-30T16:18:41Z",
-      "activityScore": 0.029197080291970802
+      "lastUpdatedAt": "2026-12-31T02:23:33Z",
+      "activityScore": 0.028503562945368172
     },
     {
-      "channelId": "199it",
-      "channelName": "199IT",
+      "channelId": "douban",
+      "channelName": "豆瓣",
+      "category": [
+        "other"
+      ],
+      "itemCount": 60,
+      "lastUpdatedAt": "2026-12-31T01:02:44Z",
+      "activityScore": 0.028503562945368172
+    },
+    {
+      "channelId": "huxiu",
+      "channelName": "虎嗅",
       "category": [
         "news",
-        "ai",
         "finance"
       ],
-      "itemCount": 50,
-      "lastUpdatedAt": "2026-12-30T21:00:47Z",
-      "activityScore": 0.024330900243309004
+      "itemCount": 51,
+      "lastUpdatedAt": "2026-12-31T02:21:26Z",
+      "activityScore": 0.024228028503562947
     },
     {
       "channelId": "laruence",
@@ -1556,19 +1582,17 @@
       ],
       "itemCount": 50,
       "lastUpdatedAt": "2026-10-30T09:43:24Z",
-      "activityScore": 0.024330900243309004
+      "activityScore": 0.023752969121140142
     },
     {
       "channelId": "oschina",
       "channelName": "开源中国",
       "category": [
-        "dev_community",
-        "ai",
-        "news"
+        "dev_community"
       ],
       "itemCount": 49,
-      "lastUpdatedAt": "2026-12-30T11:22:10Z",
-      "activityScore": 0.023844282238442822
+      "lastUpdatedAt": "2026-12-30T23:44:15Z",
+      "activityScore": 0.02327790973871734
     },
     {
       "channelId": "ptt",
@@ -1577,31 +1601,30 @@
         "other"
       ],
       "itemCount": 40,
-      "lastUpdatedAt": "2026-12-30T18:43:33Z",
-      "activityScore": 0.019464720194647202
+      "lastUpdatedAt": "2026-12-31T02:15:29Z",
+      "activityScore": 0.019002375296912115
     },
     {
       "channelId": "hacker-news",
       "channelName": "Hacker News",
       "category": [
         "dev_community",
-        "news",
-        "ai"
+        "news"
       ],
       "itemCount": 30,
-      "lastUpdatedAt": "2026-12-30T21:11:31Z",
-      "activityScore": 0.014598540145985401
+      "lastUpdatedAt": "2026-12-31T01:19:32Z",
+      "activityScore": 0.014251781472684086
     },
     {
       "channelId": "36kr",
       "channelName": "36氪",
       "category": [
         "news",
-        "ai"
+        "finance"
       ],
       "itemCount": 30,
-      "lastUpdatedAt": "2026-12-30T13:00:25Z",
-      "activityScore": 0.014598540145985401
+      "lastUpdatedAt": "2026-12-31T02:32:09Z",
+      "activityScore": 0.014251781472684086
     },
     {
       "channelId": "rengwuxian",
@@ -1612,7 +1635,7 @@
       ],
       "itemCount": 30,
       "lastUpdatedAt": "2024-12-27T10:02:13Z",
-      "activityScore": 0.014598540145985401
+      "activityScore": 0.014251781472684086
     },
     {
       "channelId": "geekpark",
@@ -1621,18 +1644,8 @@
         "news"
       ],
       "itemCount": 29,
-      "lastUpdatedAt": "2026-12-30T16:40:55Z",
-      "activityScore": 0.014111922141119221
-    },
-    {
-      "channelId": "torlock",
-      "channelName": "Torlock",
-      "category": [
-        "other"
-      ],
-      "itemCount": 29,
-      "lastUpdatedAt": "2026-12-30T21:50:47Z",
-      "activityScore": 0.014111922141119221
+      "lastUpdatedAt": "2026-12-31T00:49:46Z",
+      "activityScore": 0.013776722090261283
     },
     {
       "channelId": "devework",
@@ -1643,7 +1656,17 @@
       ],
       "itemCount": 27,
       "lastUpdatedAt": "2025-02-15T00:59:27Z",
-      "activityScore": 0.013138686131386862
+      "activityScore": 0.012826603325415678
+    },
+    {
+      "channelId": "torlock",
+      "channelName": "Torlock",
+      "category": [
+        "other"
+      ],
+      "itemCount": 24,
+      "lastUpdatedAt": "2026-12-31T02:27:37Z",
+      "activityScore": 0.01140142517814727
     },
     {
       "channelId": "solidot",
@@ -1653,7 +1676,7 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2026-12-30T16:01:27Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "ifanr",
@@ -1662,18 +1685,19 @@
         "news"
       ],
       "itemCount": 20,
-      "lastUpdatedAt": "2026-12-30T14:59:33Z",
-      "activityScore": 0.009732360097323601
+      "lastUpdatedAt": "2026-12-31T02:30:46Z",
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "gcores",
       "channelName": "机核",
       "category": [
-        "podcast"
+        "podcast",
+        "ai"
       ],
       "itemCount": 20,
-      "lastUpdatedAt": "2026-12-30T13:00:00Z",
-      "activityScore": 0.009732360097323601
+      "lastUpdatedAt": "2026-12-31T01:35:00Z",
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "bytedance-tech",
@@ -1683,7 +1707,7 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2024-04-16T01:01:10Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "ctrip-tech",
@@ -1693,7 +1717,7 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2026-05-13T02:08:50Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "apple",
@@ -1703,20 +1727,18 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2026-12-17T14:59:13Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "toodaylab",
       "channelName": "理想生活实验室",
       "category": [
         "other",
-        "ai",
-        "news",
-        "finance"
+        "news"
       ],
       "itemCount": 20,
-      "lastUpdatedAt": "2026-12-30T11:04:27Z",
-      "activityScore": 0.009732360097323601
+      "lastUpdatedAt": "2026-12-31T00:30:00Z",
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "flingtrainer",
@@ -1727,7 +1749,7 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2026-12-17T00:12:58Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "blog-devtang",
@@ -1737,7 +1759,7 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2026-12-12T15:52:00Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "blog-t9t",
@@ -1748,7 +1770,7 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2023-12-01T00:00:00Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "phodal",
@@ -1758,7 +1780,7 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2026-12-28T03:36:00Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "dumplingbao-github",
@@ -1769,7 +1791,7 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2023-01-11T05:01:08Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "feedx",
@@ -1779,17 +1801,18 @@
       ],
       "itemCount": 20,
       "lastUpdatedAt": "2022-10-26T05:16:03Z",
-      "activityScore": 0.009732360097323601
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "rss-nodeseek",
       "channelName": "NodeSeek",
       "category": [
-        "news"
+        "news",
+        "ai"
       ],
       "itemCount": 20,
-      "lastUpdatedAt": "2026-12-30T21:59:59Z",
-      "activityScore": 0.009732360097323601
+      "lastUpdatedAt": "2026-12-31T02:34:25Z",
+      "activityScore": 0.009501187648456057
     },
     {
       "channelId": "blog-codingnow",
@@ -1799,7 +1822,7 @@
       ],
       "itemCount": 15,
       "lastUpdatedAt": "2026-12-27T09:52:07Z",
-      "activityScore": 0.0072992700729927005
+      "activityScore": 0.007125890736342043
     },
     {
       "channelId": "bitinn",
@@ -1809,7 +1832,7 @@
       ],
       "itemCount": 15,
       "lastUpdatedAt": "2026-09-22T16:58:01Z",
-      "activityScore": 0.0072992700729927005
+      "activityScore": 0.007125890736342043
     },
     {
       "channelId": "ghost-mout",
@@ -1819,7 +1842,7 @@
       ],
       "itemCount": 15,
       "lastUpdatedAt": "2020-07-24T09:43:15Z",
-      "activityScore": 0.0072992700729927005
+      "activityScore": 0.007125890736342043
     },
     {
       "channelId": "wpdaxue",
@@ -1830,7 +1853,7 @@
       ],
       "itemCount": 12,
       "lastUpdatedAt": "2026-10-22T09:52:44Z",
-      "activityScore": 0.00583941605839416
+      "activityScore": 0.005700712589073635
     },
     {
       "channelId": "blog-lilydjwg",
@@ -1841,7 +1864,7 @@
       ],
       "itemCount": 12,
       "lastUpdatedAt": "2026-12-18T07:32:19Z",
-      "activityScore": 0.00583941605839416
+      "activityScore": 0.005700712589073635
     },
     {
       "channelId": "appinn",
@@ -1850,8 +1873,8 @@
         "other"
       ],
       "itemCount": 11,
-      "lastUpdatedAt": "2026-12-30T11:48:01Z",
-      "activityScore": 0.00535279805352798
+      "lastUpdatedAt": "2026-12-31T00:52:47Z",
+      "activityScore": 0.005225653206650831
     },
     {
       "channelId": "woshipm",
@@ -1862,7 +1885,7 @@
       ],
       "itemCount": 11,
       "lastUpdatedAt": "2026-11-02T09:11:13Z",
-      "activityScore": 0.00535279805352798
+      "activityScore": 0.005225653206650831
     },
     {
       "channelId": "yystv",
@@ -1872,18 +1895,20 @@
       ],
       "itemCount": 11,
       "lastUpdatedAt": "2026-12-30T16:00:00Z",
-      "activityScore": 0.00535279805352798
+      "activityScore": 0.005225653206650831
     },
     {
       "channelId": "sspai",
       "channelName": "少数派",
       "category": [
         "tech_blog",
-        "dev_community"
+        "dev_community",
+        "ai",
+        "news"
       ],
       "itemCount": 10,
-      "lastUpdatedAt": "2026-12-30T09:00:14Z",
-      "activityScore": 0.004866180048661801
+      "lastUpdatedAt": "2026-12-31T00:41:56Z",
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "github-blog",
@@ -1894,7 +1919,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-12-30T16:00:00Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "xclient",
@@ -1905,7 +1930,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-12-30T16:49:25Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "williamlong",
@@ -1916,7 +1941,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-12-30T05:02:35Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "techug",
@@ -1927,7 +1952,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-12-26T01:36:51Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "meituan-tech",
@@ -1940,7 +1965,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-12-24T00:00:00Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "runningcheese",
@@ -1950,7 +1975,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-03-10T11:30:16Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "imtx",
@@ -1960,7 +1985,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2025-07-23T02:37:04Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "weiwuhui",
@@ -1970,7 +1995,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-12-28T02:15:00Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "macshuo",
@@ -1980,7 +2005,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-11-01T08:47:24Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "dongwm",
@@ -1991,7 +2016,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2023-05-16T00:00:00Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "luolei",
@@ -2002,7 +2027,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-09-29T00:00:00Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "daimajia",
@@ -2012,7 +2037,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-12-14T04:17:05Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "greatdk",
@@ -2023,7 +2048,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-07-02T06:44:27Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "hawstein",
@@ -2035,7 +2060,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2025-08-13T00:00:00Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "haijiaoshi",
@@ -2045,7 +2070,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-11-11T08:13:12Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "blog-farmostwood",
@@ -2055,17 +2080,18 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2023-07-13T06:43:00Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "tumutanzi",
       "channelName": "土木坛子",
       "category": [
-        "tech_blog"
+        "tech_blog",
+        "ai"
       ],
       "itemCount": 10,
-      "lastUpdatedAt": "2026-12-27T16:00:00Z",
-      "activityScore": 0.004866180048661801
+      "lastUpdatedAt": "2026-12-30T16:00:00Z",
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "feeds-feedburner-kenengbarss",
@@ -2075,7 +2101,7 @@
       ],
       "itemCount": 10,
       "lastUpdatedAt": "2026-04-28T11:07:31Z",
-      "activityScore": 0.004866180048661801
+      "activityScore": 0.004750593824228029
     },
     {
       "channelId": "shuge",
@@ -2085,7 +2111,7 @@
       ],
       "itemCount": 9,
       "lastUpdatedAt": "2026-12-21T03:05:23Z",
-      "activityScore": 0.004379562043795621
+      "activityScore": 0.004275534441805225
     },
     {
       "channelId": "shrekshao-github",
@@ -2095,7 +2121,7 @@
       ],
       "itemCount": 9,
       "lastUpdatedAt": "2021-02-24T00:00:00Z",
-      "activityScore": 0.004379562043795621
+      "activityScore": 0.004275534441805225
     },
     {
       "channelId": "cnfeat",
@@ -2105,7 +2131,7 @@
       ],
       "itemCount": 9,
       "lastUpdatedAt": "2026-07-15T20:05:00Z",
-      "activityScore": 0.004379562043795621
+      "activityScore": 0.004275534441805225
     },
     {
       "channelId": "iui-su",
@@ -2115,7 +2141,17 @@
       ],
       "itemCount": 8,
       "lastUpdatedAt": "2026-12-30T09:02:00Z",
-      "activityScore": 0.0038929440389294406
+      "activityScore": 0.003800475059382423
+    },
+    {
+      "channelId": "masuit",
+      "channelName": "懒得勤快的博客",
+      "category": [
+        "tech_blog"
+      ],
+      "itemCount": 7,
+      "lastUpdatedAt": "2026-12-31T02:34:39Z",
+      "activityScore": 0.00332541567695962
     },
     {
       "channelId": "feeds-feedburner",
@@ -2126,17 +2162,7 @@
       ],
       "itemCount": 7,
       "lastUpdatedAt": "2026-12-17T01:45:24Z",
-      "activityScore": 0.0034063260340632603
-    },
-    {
-      "channelId": "huxiu",
-      "channelName": "虎嗅",
-      "category": [
-        "news"
-      ],
-      "itemCount": 7,
-      "lastUpdatedAt": "2026-12-30T21:49:50Z",
-      "activityScore": 0.0034063260340632603
+      "activityScore": 0.00332541567695962
     },
     {
       "channelId": "micheer",
@@ -2146,17 +2172,7 @@
       ],
       "itemCount": 6,
       "lastUpdatedAt": "2026-11-23T13:56:33Z",
-      "activityScore": 0.00291970802919708
-    },
-    {
-      "channelId": "masuit",
-      "channelName": "懒得勤快的博客",
-      "category": [
-        "tech_blog"
-      ],
-      "itemCount": 5,
-      "lastUpdatedAt": "2026-12-30T22:01:00Z",
-      "activityScore": 0.0024330900243309003
+      "activityScore": 0.0028503562945368173
     },
     {
       "channelId": "free-apprcn",
@@ -2165,8 +2181,8 @@
         "tech_blog"
       ],
       "itemCount": 3,
-      "lastUpdatedAt": "2026-12-30T13:40:57Z",
-      "activityScore": 0.00145985401459854
+      "lastUpdatedAt": "2026-12-31T01:58:45Z",
+      "activityScore": 0.0014251781472684087
     },
     {
       "channelId": "feedx-photoworld-xml",
@@ -2176,8 +2192,8 @@
       ],
       "itemCount": 3,
       "lastUpdatedAt": "2026-12-21T08:59:07Z",
-      "activityScore": 0.00145985401459854
+      "activityScore": 0.0014251781472684087
     }
   ],
-  "summary": "今日热度榜首《国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据》（来自 国家统计局 · 数据解读，hotScore=1），关键词「项目」热度居前；70 个跨源主题。"
+  "summary": "今日热度榜首《国家统计局服务业调查中心首席统计师霍丽慧解读2026年12月中国采购经理指数》（来自 国家统计局 · 数据解读，hotScore=1），关键词「项目」热度居前；71 个跨源主题。"
 }
